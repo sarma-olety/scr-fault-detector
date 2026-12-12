@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+models/
+reports/
+build/
+dist/
+*.spec
+INTERVIEW_NOTES.md
